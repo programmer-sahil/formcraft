@@ -18,6 +18,7 @@
 ### Tests & Verification
 - `cd web && npm run lint` — Passed (0 errors, 0 warnings).
 - `cd web && npm run build` — Passed (all routes prerendered cleanly: `/`, `/dashboard`, `/login`, `/register`, `/_not-found`).
+- Light-mode visual upgrade complete (icy-blue gradients, royal blue `#2348B8` accents, deep navy `#0B1F42` text, layered shadows) without modifying dark mode.
 
 ### Remaining Work
 - Backend authentication, database schema, and forms CRUD in `/api`.
